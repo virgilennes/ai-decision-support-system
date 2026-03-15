@@ -1,0 +1,124 @@
+.network-graph {
+  background: rgba(10, 14, 39, 0.95);
+  border: 1px solid #2a3f5f;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.network-graph.minimized {
+  margin-bottom: 1rem;
+}
+
+.graph-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: linear-gradient(90deg, #1a237e 0%, #283593 100%);
+  border-bottom: 2px solid #3949ab;
+}
+
+.graph-icon {
+  font-size: 1.2rem;
+}
+
+.graph-header h3 {
+  flex: 1;
+  font-size: 1rem;
+  color: #fff;
+  margin: 0;
+}
+
+.minimize-btn {
+  background: rgba(33, 150, 243, 0.2);
+  border: 1px solid #2196f3;
+  color: #2196f3;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+  margin-left: 0.5rem;
+}
+
+.minimize-btn:hover {
+  background: rgba(33, 150, 243, 0.4);
+  transform: scale(1.05);
+}
+
+.minimize-btn:active {
+  transform: scale(0.95);
+}
+
+.graph-status {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #4caf50;
+  background: rgba(76, 175, 80, 0.2);
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  border: 1px solid #4caf50;
+  animation: pulse-status 2s infinite;
+}
+
+@keyframes pulse-status {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.graph-legend {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.8rem 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid #2a3f5f;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #b0bec5;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.legend-dot.source {
+  background: #2196f3;
+}
+
+.legend-dot.processor {
+  background: #9c27b0;
+}
+
+.legend-dot.partner {
+  background: #4caf50;
+}
+
+.network-canvas {
+  width: 100%;
+  height: 400px;
+  display: block;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.graph-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #78909c;
+  font-size: 0.9rem;
+}

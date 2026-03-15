@@ -1,0 +1,25 @@
+.App {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+}
+
+.main-container {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.map-section {
+  flex: 1.5;
+  position: relative;
+  border-right: 2px solid #2a3f5f;
+}
+
+.analysis-section {
+  flex: 1;
+  overflow-y: auto;
+  background: rgba(10, 14, 39, 0.8);
+  backdrop-filter: blur(10px);
+}
