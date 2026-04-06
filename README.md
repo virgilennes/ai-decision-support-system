@@ -1,4 +1,4 @@
-# C2 AI Decision Support System Demo
+# AI Decision Support System Demo
 
 A demonstration solution for Command and Control decision-making using AWS Bedrock and SageMaker to analyze regional operational data and suggest command options for joint operations across Central and South Asia.
 
