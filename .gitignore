@@ -25,3 +25,10 @@ frontend/build/
 # OS
 .DS_Store
 Thumbs.db
+
+# Credentials & secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.json
